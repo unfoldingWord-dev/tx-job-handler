@@ -1059,7 +1059,7 @@ class PdfConverter(Converter):
                             part = BeautifulSoup(f'<a href="#{self.all_rcs[rc_link].article_id}" class="pageref round bold black local-article">{self.all_rcs[rc_link].title}</a>',
                                              'html.parser').find('a')
                         else:
-                            part = BeautifulSoup(f'<span class="remove-article">{self.all_rcs[rc_link].title} <a href="https://git.door43.org/attachments/90c6a9af-c89b-445a-be9d-b8de92880d40" target="ta-pdf">(UTA PDF)</span>', 'html.parser').find('span')
+                            part = BeautifulSoup(f'<span class="remove-article">{self.all_rcs[rc_link].title} <a href="htts://preview.door43.org/u/unfoldingWord/en_ta#{self.all_rcs[rc_link].article_id}" target="ta-pdf">(UTA PDF)</span>', 'html.parser').find('span')
                     else:
                         part = soup.new_string(part)
                 last_part.insert_after(part)
